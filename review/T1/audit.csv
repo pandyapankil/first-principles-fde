@@ -1,0 +1,101 @@
+fictional_case,channel,issue,agent_minutes_incl_rework,repeat_7d,authenticated,tracking,approval_required,shift,eligible,reason
+SIM-001,email,Order status,4,No,Yes,Fresh,No,Vendor,No,email outside chat
+SIM-002,chat,Order status,3,No,No,Fresh,Yes,Vendor,No,unauthenticated; approval required
+SIM-003,chat,Order status,3,No,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-004,email,Order status,5,Yes,Yes,Fresh,No,Vendor,No,email outside chat
+SIM-005,chat,Order status,3,No,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-006,email,Order status,7,No,Yes,Fresh,No,Vendor,No,email outside chat
+SIM-007,email,Order status,5,No,Yes,Fresh,No,Vendor,No,email outside chat
+SIM-008,chat,Order status,5,No,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-009,chat,Order status,4,Yes,Yes,Fresh,No,Overtime,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-010,email,Order status,7,No,Yes,Fresh,No,Vendor,No,email outside chat
+SIM-011,phone,Order status,9,No,Yes,Fresh,No,Core,No,phone outside chat
+SIM-012,chat,Order status,7,No,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-013,phone,Order status,5,No,Yes,Fresh,No,Vendor,No,phone outside chat
+SIM-014,chat,Order status,5,No,Yes,Stale,No,Core,No,stale tracking
+SIM-015,chat,Order status,5,No,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-016,chat,Order status,8,No,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-017,email,Order status,6,No,No,Fresh,Yes,Vendor,No,email outside chat; unauthenticated; approval required
+SIM-018,email,Order status,9,No,Yes,Fresh,Yes,Core,No,email outside chat; approval required
+SIM-019,email,Order status,4,No,Yes,Fresh,No,Vendor,No,email outside chat
+SIM-020,email,Order status,6,No,Yes,Fresh,No,Vendor,No,email outside chat
+SIM-021,email,Order status,7,Yes,Yes,Fresh,No,Vendor,No,email outside chat
+SIM-022,chat,Order status,4,No,Yes,Stale,No,Core,No,stale tracking
+SIM-023,email,Order status,6,No,No,Fresh,No,Core,No,email outside chat; unauthenticated
+SIM-024,email,Order status,4,No,Yes,Fresh,Yes,Core,No,email outside chat; approval required
+SIM-025,chat,Order status,5,No,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-026,chat,Order status,4,No,No,Fresh,No,Core,No,unauthenticated
+SIM-027,email,Order status,3,No,Yes,Fresh,No,Vendor,No,email outside chat
+SIM-028,chat,Order status,9,No,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-029,chat,Order status,7,No,Yes,Fresh,No,Core,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-030,chat,Order status,6,No,Yes,Fresh,Yes,Vendor,No,approval required
+SIM-031,email,Order status,8,Yes,Yes,Fresh,No,Overtime,No,email outside chat
+SIM-032,chat,Order status,4,Yes,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-033,chat,Order status,3,No,Yes,Fresh,Yes,Vendor,No,approval required
+SIM-034,chat,Order status,4,No,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-035,email,Order status,5,Yes,Yes,Fresh,No,Vendor,No,email outside chat
+SIM-036,email,Order status,8,No,Yes,Fresh,No,Vendor,No,email outside chat
+SIM-037,chat,Order status,5,Yes,Yes,Stale,No,Vendor,No,stale tracking
+SIM-038,chat,Order status,4,No,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-039,chat,Order status,9,No,Yes,Fresh,No,Vendor,Yes,Authenticated order-status chat; fresh tracking; no approval required
+SIM-040,email,Order status,5,No,Yes,Fresh,No,Core,No,email outside chat
+SIM-041,email,Returns,8,No,Yes,N/A,No,Core,No,Returns outside pilot; email outside chat
+SIM-042,email,Returns,12,No,Yes,N/A,No,Vendor,No,Returns outside pilot; email outside chat
+SIM-043,email,Returns,13,No,Yes,N/A,Yes,Vendor,No,Returns outside pilot; email outside chat; approval required
+SIM-044,phone,Returns,9,No,Yes,N/A,No,Vendor,No,Returns outside pilot; phone outside chat
+SIM-045,email,Returns,12,No,Yes,N/A,No,Core,No,Returns outside pilot; email outside chat
+SIM-046,email,Returns,8,No,Yes,N/A,No,Overtime,No,Returns outside pilot; email outside chat
+SIM-047,chat,Returns,10,No,Yes,N/A,Yes,Vendor,No,Returns outside pilot; approval required
+SIM-048,phone,Returns,13,No,Yes,N/A,No,Vendor,No,Returns outside pilot; phone outside chat
+SIM-049,chat,Returns,13,No,Yes,N/A,No,Vendor,No,Returns outside pilot
+SIM-050,email,Returns,11,No,Yes,N/A,No,Core,No,Returns outside pilot; email outside chat
+SIM-051,chat,Returns,9,No,Yes,N/A,No,Vendor,No,Returns outside pilot
+SIM-052,chat,Returns,12,No,Yes,N/A,No,Vendor,No,Returns outside pilot
+SIM-053,chat,Returns,9,No,Yes,N/A,No,Vendor,No,Returns outside pilot
+SIM-054,email,Returns,13,No,Yes,N/A,No,Overtime,No,Returns outside pilot; email outside chat
+SIM-055,chat,Returns,12,No,Yes,N/A,No,Vendor,No,Returns outside pilot
+SIM-056,email,Returns,9,No,Yes,N/A,No,Core,No,Returns outside pilot; email outside chat
+SIM-057,chat,Returns,7,No,Yes,N/A,No,Core,No,Returns outside pilot
+SIM-058,chat,Returns,8,Yes,Yes,N/A,No,Vendor,No,Returns outside pilot
+SIM-059,email,Returns,13,No,Yes,N/A,No,Overtime,No,Returns outside pilot; email outside chat
+SIM-060,chat,Returns,9,No,Yes,N/A,No,Vendor,No,Returns outside pilot
+SIM-061,chat,Returns,8,No,Yes,N/A,No,Vendor,No,Returns outside pilot
+SIM-062,email,Returns,12,No,Yes,N/A,No,Vendor,No,Returns outside pilot; email outside chat
+SIM-063,phone,Returns,13,No,Yes,N/A,No,Vendor,No,Returns outside pilot; phone outside chat
+SIM-064,chat,Returns,13,No,Yes,N/A,No,Vendor,No,Returns outside pilot
+SIM-065,email,Returns,12,No,Yes,N/A,No,Vendor,No,Returns outside pilot; email outside chat
+SIM-066,email,Product information,8,No,No,N/A,No,Vendor,No,Product information outside pilot; email outside chat; unauthenticated
+SIM-067,chat,Product information,8,No,No,N/A,No,Vendor,No,Product information outside pilot; unauthenticated
+SIM-068,chat,Product information,6,No,Yes,N/A,No,Vendor,No,Product information outside pilot
+SIM-069,chat,Product information,9,No,Yes,N/A,No,Overtime,No,Product information outside pilot
+SIM-070,email,Product information,11,Yes,Yes,N/A,No,Vendor,No,Product information outside pilot; email outside chat
+SIM-071,email,Product information,6,No,Yes,N/A,No,Vendor,No,Product information outside pilot; email outside chat
+SIM-072,phone,Product information,11,No,Yes,N/A,No,Vendor,No,Product information outside pilot; phone outside chat
+SIM-073,email,Product information,6,No,Yes,N/A,No,Vendor,No,Product information outside pilot; email outside chat
+SIM-074,chat,Product information,8,No,Yes,N/A,Yes,Vendor,No,Product information outside pilot; approval required
+SIM-075,email,Product information,7,Yes,Yes,N/A,No,Core,No,Product information outside pilot; email outside chat
+SIM-076,chat,Product information,5,No,Yes,N/A,Yes,Vendor,No,Product information outside pilot; approval required
+SIM-077,chat,Product information,8,No,Yes,N/A,No,Vendor,No,Product information outside pilot
+SIM-078,chat,Product information,8,No,Yes,N/A,No,Core,No,Product information outside pilot
+SIM-079,email,Product information,8,Yes,Yes,N/A,Yes,Vendor,No,Product information outside pilot; email outside chat; approval required
+SIM-080,phone,Product information,8,Yes,Yes,N/A,No,Core,No,Product information outside pilot; phone outside chat
+SIM-081,email,Payment issues,12,No,Yes,N/A,Yes,Vendor,No,Payment issues outside pilot; email outside chat; approval required
+SIM-082,chat,Payment issues,18,No,Yes,N/A,Yes,Vendor,No,Payment issues outside pilot; approval required
+SIM-083,chat,Payment issues,15,No,Yes,N/A,Yes,Vendor,No,Payment issues outside pilot; approval required
+SIM-084,chat,Payment issues,14,No,Yes,N/A,Yes,Vendor,No,Payment issues outside pilot; approval required
+SIM-085,phone,Payment issues,15,No,Yes,N/A,Yes,Vendor,No,Payment issues outside pilot; phone outside chat; approval required
+SIM-086,email,Payment issues,18,No,Yes,N/A,Yes,Vendor,No,Payment issues outside pilot; email outside chat; approval required
+SIM-087,email,Payment issues,15,No,Yes,N/A,Yes,Overtime,No,Payment issues outside pilot; email outside chat; approval required
+SIM-088,chat,Payment issues,12,No,Yes,N/A,Yes,Vendor,No,Payment issues outside pilot; approval required
+SIM-089,phone,Payment issues,18,No,Yes,N/A,Yes,Vendor,No,Payment issues outside pilot; phone outside chat; approval required
+SIM-090,chat,Payment issues,16,No,Yes,N/A,Yes,Core,No,Payment issues outside pilot; approval required
+SIM-091,email,Payment issues,15,No,Yes,N/A,Yes,Core,No,Payment issues outside pilot; email outside chat; approval required
+SIM-092,chat,Payment issues,16,No,Yes,N/A,Yes,Vendor,No,Payment issues outside pilot; approval required
+SIM-093,phone,Damaged items,23,No,No,N/A,Yes,Overtime,No,Damaged items outside pilot; phone outside chat; unauthenticated; approval required
+SIM-094,chat,Damaged items,19,No,Yes,N/A,Yes,Vendor,No,Damaged items outside pilot; approval required
+SIM-095,chat,Damaged items,20,Yes,Yes,N/A,Yes,Core,No,Damaged items outside pilot; approval required
+SIM-096,email,Damaged items,23,No,Yes,N/A,Yes,Core,No,Damaged items outside pilot; email outside chat; approval required
+SIM-097,email,Damaged items,18,No,Yes,N/A,Yes,Vendor,No,Damaged items outside pilot; email outside chat; approval required
+SIM-098,chat,Damaged items,17,No,Yes,N/A,Yes,Core,No,Damaged items outside pilot; approval required
+SIM-099,chat,Damaged items,22,No,No,N/A,Yes,Vendor,No,Damaged items outside pilot; unauthenticated; approval required
+SIM-100,chat,Damaged items,20,No,Yes,N/A,Yes,Vendor,No,Damaged items outside pilot; approval required

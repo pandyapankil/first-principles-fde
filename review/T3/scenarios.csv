@@ -1,0 +1,11 @@
+hypothesis,vendor_hours_cut,ot_hours_cut,gross_cut_usd_mo,new_usd_mo,net_cut_usd_mo,spend_usd_mo,above_target_usd_mo,setup_usd,simple_payback_months
+Baseline,0,0,0,0,0,20000,10000,0,NA
+Launch without cancellable shifts,0,0,0,1000,-1000,21000,11000,5000,NA
+Pilot shift tags at 50% time removal and full matching,0,1.3319,33.3,1000,-966.7,20966.7,10966.7,5000,NA
+Pilot shift tags at 100% time removal and full matching,25,2.6639,566.6,1000,-433.4,20433.4,10433.4,5000,NA
+Pilot perfect pooling highest rate first,0,51.2794,1281.98,1000,281.98,19718.02,9718.02,5000,17.73
+Recurring break-even example,50,0,1000,1000,0,20000,10000,5000,NA
+Target boundary only,450,80.0,11000.0,1000,10000.0,10000.0,0.0,5000,0.5
+Target boundary only,475,60.0,11000.0,1000,10000.0,10000.0,0.0,5000,0.5
+Target boundary only,500,40.0,11000.0,1000,10000.0,10000.0,0.0,5000,0.5
+Entire variable bill eliminated,500,80,12000,1000,11000,9000,-1000,5000,0.45
