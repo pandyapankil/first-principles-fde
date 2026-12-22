@@ -16,3 +16,13 @@ The HTML is specific to the support case. The Markdown skill works with other pr
 ## License
 
 [MIT](LICENSE) © 2026 Pankil K. Pandya
+
+## FDE manager skill
+
+[Installable workflow and commands](skills/fde-manager/SKILL.md) · [Four-session launcher](skills/fde-manager/dispatch.py)
+
+Requires Freehand and Python 3.9+. Copy `skills/fde-manager/` into `~/.freehand/skills/` and start a new chat. Supply your own approved brief and case CSV; the example filenames are placeholders.
+
+> Use fde-manager to prepare four independent assignments for this brief and sample. Show me the prompts before launching.
+
+After review, ask it to launch and reconcile the workload audit, offline replay, pilot readiness and financial validation. Launch uses four model sessions, not a live pilot. Use a private working directory outside this public checkout for client data and logs.
