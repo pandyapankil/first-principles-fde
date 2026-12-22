@@ -1,0 +1,93 @@
+Support cost review | Internal FDE handoff
+
+2026-12-22
+
+Outcome: Reduce reported monthly spend from $20,000 to $10,000 including AI and human review. Confirm deadline and service limits.
+
+Client discovery
+
+Goal and timeline — Open: Is the goal to bring total monthly support spending from $20,000 to $10,000, including new tools and ongoing oversight? By when, and what budget is available for setup?
+
+Costs that can change — Open: What does the $20,000 cover (payroll, overtime, contractors, software)? Which costs could fall within that timeframe, given staffing commitments and contracts?
+
+Volume and agent time — Open: For the last three months, how many requests came in by channel? What were the five most common issues, and how much agent time did each take?
+
+Causes and prior work — Open: What drives repeat contacts? Which issues have you already tried to address through product changes, help articles or automation, and what happened?
+
+Service quality — Open: What are your current response times, repeat contact rates and customer satisfaction scores? Which service commitments must we maintain?
+
+Access and escalation — Open: Which cases must stay with a person? What systems or approved content could a chatbot use, and what privacy or escalation rules apply?
+
+Illustrative scenario, not evidence
+
+Scenario at $20,000/month: $5,000 net savings. $5,000 short of the monthly savings goal. Estimate only.
+
+The calculator assumes 50% less agent time and 60% of that capacity removable, with $1,000 in new monthly costs.
+
+Monthly support cost ($): 20000
+
+Agent time saved by AI: 50%
+
+Share of freed capacity you can stop paying for: 60%
+
+Monthly AI fees ($): 700
+
+Monthly maintenance & review ($): 300
+
+One-time setup ($): 5000
+
+Gross savings: $6,000
+
+New monthly costs: $1,000
+
+Projected monthly spend: $15,000
+
+Target monthly spend: $10,000
+
+Net reduction: 25.0%
+
+Agent time savings needed for target: 91.7%
+
+Setup payback: 1 months
+
+First year after setup: $55,000
+
+Run A before B. Begin C with finance and reconcile after B. Use the client target, not a hypothetical baseline. Keep raw tickets in client systems.
+
+A · Enough work is eligible: Repetitive, permitted cases account for enough agent time to make the savings goal possible.
+
+Audit the workload | FDE + support lead | Assigned: TBD | Review: TBD
+
+Randomly sample 100 recent tickets across channels. Record root cause, agent minutes, repeat contacts, required approvals and safe automation options. Compare the mix with monthly totals.
+
+Pass if: Eligible minutes divided by total minutes must cover the minimum time reduction needed for the client goal, using finance’s removable cost share. Exclude cases requiring human judgment. If inputs are unknown, mark inconclusive.
+
+Result: Not run | Evidence: Pending
+
+B · Quality holds up: AI reduces total agent minutes without shifting work into escalations or repeat contacts.
+
+Pilot one category | FDE + quality lead | Assigned: TBD | Review: TBD
+
+Agree on numeric quality limits, sample size and stop rules first. Get privacy approval and enable human fallback. Randomly split eligible cases between current support and AI for two weeks. Track handoffs and seven days of repeat contacts. Stop on safety breaches.
+
+Pass if: Compare agent minutes per resolved case, accuracy, response time and satisfaction. All agreed limits must hold and the measured time reduction, weighted by eligible workload, must meet the required share. Extend an undersized sample.
+
+Result: Not run | Evidence: Pending
+
+C · Savings reach the budget: Saved hours translate to expenses the client can actually remove after new fees.
+
+Reconcile the costs | FDE + finance lead | Assigned: TBD | Review: TBD
+
+Check three months of bills, staffing schedules and contract dates. Identify cancellable shifts or fees. Match these to pilot hours, deduct software, maintenance and review, and record setup separately.
+
+Pass if: Finance confirms at least $10,000 in recurring monthly net savings and total monthly spend at or below $10,000 by the agreed date. Exclude redeployed time that stays on payroll.
+
+Result: Not run | Evidence: Pending
+
+Hold the rollout decision until all questions are verified and tests pass.
+
+All pass → Review rollout: Get client approval for a phased expansion with monitoring.
+
+Evidence missing → Retest: Resolve open questions or extend the sample. Keep estimates separate.
+
+Any fail → Revise: Revisit the failed claim. Compare prevention, self-service and workflow changes.

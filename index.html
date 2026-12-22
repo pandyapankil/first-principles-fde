@@ -1,0 +1,215 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Support costs | First principles</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f7;color:#142949;font:16px/1.5 system-ui}main{width:min(1180px,94%);margin:auto}header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{padding:18px 0}header b:before{content:'◩';color:#087564;margin-right:9px;font-size:22px}small,aside{color:#456078;font-size:14px}section,article{padding:clamp(18px,3vw,38px);border-radius:18px}section{background:#122e50;color:white;display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}h1{font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-.045em;margin:0}section p{color:#d1e2f2;margin-bottom:0}figure{margin:0}figure b{font-size:26px;color:#92efda}.bar{height:34px;background:linear-gradient(90deg,#80e3c9 50%,transparent 50%),repeating-linear-gradient(-45deg,#456381 0 3px,transparent 3px 8px);margin:12px 0;border-radius:6px}h2{letter-spacing:-.035em;margin:0 0 8px;font-size:25px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start;margin:20px 0}article{background:white;min-width:0}summary{cursor:pointer;font-weight:650;padding:14px 0}details{border-top:1px solid #d6e1ea}details[open]{padding-bottom:12px}details[open] summary{color:#086456}details p{margin:0 0 12px}main>details{padding:0 20px;background:#dfeaf1;border:0;border-radius:12px;margin-top:14px}progress{width:100%;height:10px;accent-color:#087564;margin:12px 0}textarea,input,button{font:inherit;color:inherit}textarea,input[type=text]{width:100%;border:1px solid #bccdda;padding:12px;border-radius:8px;background:#fafcfd}textarea{resize:vertical}label{cursor:pointer}input[type=checkbox]{accent-color:#087564;width:17px;height:17px;vertical-align:middle}button{cursor:pointer;padding:10px 16px;border-radius:8px;background:#087564;color:white;border:none;font-weight:600}button:hover{background:#124668}button:disabled{opacity:.5}button+button{background:#e3edf6;color:#142949}button+button:hover{background:#caddeb}#draft{height:52vh;min-height:320px;margin:14px 0;font:16px/1.6 Georgia,serif}#mail{position:sticky;top:10px;border-top:5px solid #087564}#msg{display:block;margin-top:12px}summary span{float:right;color:#087564;font-size:14px}footer{margin:20px 0 50px} @media(max-width:800px){section,.grid{grid-template-columns:1fr;gap:20px}#mail{position:static}header small{font-size:12px}}
+
+nav{display:flex;gap:4px;margin-top:14px;border-bottom:1px solid #bfceda}
+nav button,nav button+button{background:transparent;color:#38516a;border-radius:0;border-bottom:4px solid transparent}
+nav button[aria-selected=true]{color:#075e54;border-color:#087564}
+nav button:hover{background:#dbeae9}
+[hidden]{display:none!important} .sheet{padding:0;background:white;color:inherit;align-items:stretch;gap:0;overflow:hidden}
+.sheet article{border-radius:0;border-bottom:1px solid #d6e1ea;padding:26px 30px}.sheet article:nth-child(odd){border-right:1px solid #d6e1ea}
+h2{color:#123253}.sheet h2:before{content:'◆';color:#087564;font-size:15px;vertical-align:middle;margin-right:12px}
+article p{margin:6px 0 12px}.result{background:#def4ed;color:#105548;border-radius:10px;padding:16px;margin-top:16px;overflow-wrap:anywhere}.result.short{background:#fff2da;color:#774811}
+#verified p{border-left:3px solid #42ac96;padding-left:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+#controls label,.line{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:14px 0 4px;font-weight:600}
+input[type=number]{width:120px;padding:7px;border:1px solid #bccdda;border-radius:6px}input[type=range]{width:100%;accent-color:#087564}
+.line{font-weight:400;border-bottom:1px solid #d6e1ea;padding:8px 0;margin:0}.line b{text-align:right}
+#net{font-size:40px;letter-spacing:-.04em;display:block}select{padding:8px;border-radius:6px;color:inherit;font:inherit;max-width:100%}
+@media(max-width:650px){nav button{padding:9px 3px;flex:1;font-size:14px}.sheet article{padding:20px}.line{font-size:14px}}
+#principles{margin:24px auto}#principles h2{margin:0}#principles i{display:inline-grid;place-items:center;border-radius:50%;font:600 16px system-ui;color:white;background:#087564;width:30px;height:30px;margin-right:10px;vertical-align:3px}
+.path,.lanes{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px}
+.path{grid-template-columns:repeat(2,minmax(0,1fr));gap:46px}.path article:first-child{position:relative}.path article:first-child:after{content:'→';position:absolute;left:calc(100% + 7px);top:36%;color:#087564;font-size:30px}
+#principles article{padding:22px;border-radius:12px;overflow-wrap:anywhere}#principles article h2{margin-bottom:10px}.bridge{text-align:center;color:#066859;font-weight:650;margin:17px 0;display:flex;align-items:center;gap:18px}.bridge:before,.bridge:after{content:'';flex:1;border-top:1px solid #aec6cc}
+#claims article{background:#d9efe9;display:flex;flex-direction:column}#claims a{color:#075949;font-weight:600;margin-top:auto}#principles b{font-size:18px}#checks article{border-top:4px solid #67839c}#checks [data-state=Pass]{border-color:#087564}#checks [data-state=Fail]{border-color:#b7481b}
+#checks label,.hint:not([hidden]){display:block;margin-top:10px}#checks input,#checks select{display:block;width:100%;padding:9px;font:inherit;border:1px solid #bccdda;border-radius:8px}#checks details{font-size:15px}#checks{align-items:start}
+@media(max-width:850px){.path,.lanes{grid-template-columns:1fr}.path article:first-child:after{content:'↓';top:100%;left:48%}}
+</style><main><header><b>First principles / Support operations</b><small id=save>Private workspace</small></header>
+<section><div><h1>Can we halve support costs?</h1><p>The client reports $20,000 a month. We need to find out which expenses would actually fall if a chatbot handled more requests.</p></div><figure><div class=row><strong>Monthly spend</strong><strong>$20,000 reported</strong></div><div class=bar></div><div class=row><div><b>$10,000</b><br>Target spend</div><div><b>$10,000</b><br>Net savings needed</div></div><p>50% reduction · $120,000 over 12 full months at target, before one-time costs.</p></figure></section>
+<nav role=tablist aria-label="Support cost review">
+<button role=tab id=t1 aria-controls=principles>First Principles</button>
+<button role=tab id=t2 aria-controls=clients>Client Questions</button>
+<button role=tab id=t3 aria-controls=calculator>Savings Calculator</button>
+</nav>
+<div id=principles role=tabpanel aria-labelledby=t1>
+<div class=row><h2>Client validation plan</h2><button id=handoff>Download FDE handoff ↓</button></div>
+<small>Internal brief · Includes verified notes, open questions, model inputs and test records. Review before sharing.</small>
+<dialog id=exportBox aria-labelledby=exportHeading style="width:min(92%,680px);border:0;border-radius:14px;color:inherit">
+<div class=row><h2 id=exportHeading>FDE handoff</h2><button id=closeExport>Close</button></div>
+<p id=exportStatus role=status></p>
+<textarea id=exportText readonly rows=14 aria-label="Generated handoff"></textarea>
+<div class=row><button id=copyExport>Copy handoff</button><a id=retryExport download="FDE-support-review.txt">Download again</a></div>
+</dialog>
+<div class=path>
+<article><h2><i>1</i>Outcome</h2>Spend <b>$10,000 or less per month</b> including AI and oversight, without lowering service quality. Agree on the deadline and service limits with the client.</article>
+<article><h2><i>2</i>Facts</h2>Client reports $20,000/month. Halving that requires $10,000 in monthly net savings.<details><summary id=status></summary><div id=verified></div><button onclick="show(1)">Review client questions</button></details></article>
+</div>
+<div class=bridge>↓ What must be true?</div>
+<div class=row><h2><i>3</i>Assumptions</h2><button onclick="show(2)">Adjust scenario</button></div>
+<p id=hypothesis></p><div class=lanes id=claims></div>
+<div class=bridge>↓ Check each claim with the client</div>
+<div class=row><h2><i>4</i>Tests</h2><strong id=recorded></strong></div>
+<p>Run A before B. Start C with a cost review, then reconcile it with pilot results. Keep raw tickets in client systems.</p>
+<div class=lanes id=checks></div>
+<div class=bridge>↓ Review evidence together</div>
+<article id=reviewBox><h2>Decision</h2><strong id=nextStep role=status></strong><div class=result id=decision></div>
+<div class=lanes><p><b>All pass → Review rollout</b><br>Get client approval for a phased expansion with monitoring.</p><p><b>Evidence missing → Retest</b><br>Resolve open questions or extend the sample. Keep estimates separate.</p><p><b>Any fail → Revise</b><br>Revisit the failed claim. Compare prevention, self-service and workflow changes.</p></div></article>
+</div>
+<div id=clients role=tabpanel aria-labelledby=t2 hidden>
+<div class=grid><article><h2>Client questions</h2><div class=row><small id=count></small><label><input type=checkbox id=filter> Open only</label></div><progress id=progress max=6 value=0></progress><div id=list></div></article>
+<article id=mail><h2>Follow-up email</h2><aside>Includes only open questions. Your answers and source notes stay private.</aside><textarea id=draft readonly aria-label='Email preview'></textarea><div class=row><button id=copy>Copy email</button><button id=download>Save as text</button></div><small role=status id=msg>Replace the names before sending.</small></article></div></div>
+<div class=grid role=tabpanel aria-labelledby=t3 id=calculator hidden>
+<article><div class=row><h2>Model a scenario</h2><select id=preset aria-label="Example scenarios"><option>Conservative</option><option selected>Base case</option><option>Optimistic</option><option disabled>Custom</option></select></div>
+<small>Illustrative inputs only. Use client evidence to adjust them. Changing the baseline also scales the 50% goal here, not the client brief.</small>
+<div id=controls>
+<label>Monthly support cost ($) <input id=cost type=number min=1 max=99999999 value=20000></label>
+<label for=work>Agent time saved by AI <output id=w></output></label><input id=work type=range min=0 max=100 value=50>
+<small>Use net hours saved after handoffs and repeat contacts, not the percentage of tickets answered.</small>
+<label for=real>Share of freed capacity you can stop paying for <output id=r></output></label><input id=real type=range min=0 max=100 value=60>
+<small>Use zero if all wages and contracts stay fixed.</small>
+<label>Monthly AI fees ($) <input id=fees type=number min=0 max=99999999 value=700></label>
+<label>Monthly maintenance &amp; review ($) <input id=review type=number min=0 max=99999999 value=300></label>
+<label>One-time setup ($) <input id=setup type=number min=0 max=99999999 value=5000></label></div></article>
+<article aria-live=polite><h2>Monthly net savings</h2><b id=net></b><div id=lines></div><div id=verdict class=result></div><details><summary>How the estimate works</summary>Gross savings = monthly cost × share of agent time saved × share of capacity removable from the budget. This assumes proportional costs. Subtract new monthly fees and oversight to get net savings. Setup affects payback and first-year savings only. First year assumes 12 months at the modeled rate.</details></article></div>
+<footer><small>Notes are stored in this browser when available. Use aggregate figures only. Anyone with access to this browser profile may see saved notes.</small></footer></main>
+<script>
+const $=id=>document.getElementById(id), questions=[
+['Goal and timeline','Is the goal to bring total monthly support spending from $20,000 to $10,000, including new tools and ongoing oversight? By when, and what budget is available for setup?','Confirm whether the goal is lower spending or capacity for growth.'],
+['Costs that can change','What does the $20,000 cover (payroll, overtime, contractors, software)? Which costs could fall within that timeframe, given staffing commitments and contracts?','A quieter queue may leave the payroll unchanged.'],
+['Volume and agent time','For the last three months, how many requests came in by channel? What were the five most common issues, and how much agent time did each take?','Look for the largest share of hours, not just the highest volume.'],
+['Causes and prior work','What drives repeat contacts? Which issues have you already tried to address through product changes, help articles or automation, and what happened?','A product fix could remove the need for support entirely.'],
+['Service quality','What are your current response times, repeat contact rates and customer satisfaction scores? Which service commitments must we maintain?','Set limits for a pilot before measuring savings.'],
+['Access and escalation','Which cases must stay with a person? What systems or approved content could a chatbot use, and what privacy or escalation rules apply?','Check what the chatbot could safely resolve end to end.']];
+const key='support-discovery-v1';let data=questions.map(()=>({note:'',done:false}));try{data=JSON.parse(localStorage.getItem(key))||data}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(data));$('save').textContent='Saved in this browser'}catch{$('save').textContent='Storage unavailable · session only'}}
+questions.forEach(([title,q,hint],i)=>{let el=document.createElement('details');el.innerHTML=`<summary><span></span>${title}</summary><p>${q}</p><p><small>${hint}</small></p><textarea rows=2 aria-label="${title} answer and source" placeholder="Answer, source and date"></textarea><label><input type=checkbox> Verified with client</label>`;$('list').append(el);const note=el.querySelector('textarea'),box=el.querySelector('input'),item=data[i];note.value=item.note;box.checked=item.done;box.disabled=!note.value.trim();note.oninput=()=>{item.note=note.value;item.done=box.checked=false;box.disabled=!note.value.trim();update()};box.onchange=()=>{item.done=box.checked;update()}});
+const plan=[
+ ['Enough work is eligible','Repetitive, permitted cases account for enough agent time to make the savings goal possible.','Audit the workload','FDE + support lead','Randomly sample 100 recent tickets across channels. Record root cause, agent minutes, repeat contacts, required approvals and safe automation options. Compare the mix with monthly totals.','Eligible minutes divided by total minutes must cover the minimum time reduction needed for the client goal, using finance’s removable cost share. Exclude cases requiring human judgment. If inputs are unknown, mark inconclusive.'],
+ ['Quality holds up','AI reduces total agent minutes without shifting work into escalations or repeat contacts.','Pilot one category','FDE + quality lead','Agree on numeric quality limits, sample size and stop rules first. Get privacy approval and enable human fallback. Randomly split eligible cases between current support and AI for two weeks. Track handoffs and seven days of repeat contacts. Stop on safety breaches.','Compare agent minutes per resolved case, accuracy, response time and satisfaction. All agreed limits must hold and the measured time reduction, weighted by eligible workload, must meet the required share. Extend an undersized sample.'],
+ ['Savings reach the budget','Saved hours translate to expenses the client can actually remove after new fees.','Reconcile the costs','FDE + finance lead','Check three months of bills, staffing schedules and contract dates. Identify cancellable shifts or fees. Match these to pilot hours, deduct software, maintenance and review, and record setup separately.','Finance confirms at least $10,000 in recurring monthly net savings and total monthly spend at or below $10,000 by the agreed date. Exclude redeployed time that stays on payroll.']
+];
+const testKey=key+'-tests';
+let records=plan.map(()=>({owner:'',date:'',evidence:'',result:'Not run'}));
+try{records=JSON.parse(localStorage.getItem(testKey))||records}catch{}
+function refreshPlan(){
+ const outcomes=records.map(x=>x.result);
+ $('recorded').textContent=`${outcomes.filter(x=>x!=='Not run').length} of 3 results recorded`;
+ $('nextStep').textContent=outcomes.includes('Fail')?'Revise the failed assumption before expanding.':outcomes.every(x=>x==='Pass')&&data.every(x=>x.done)?'Ready for client review. Confirm results and sign-off before rollout.':'Hold the rollout decision until all questions are verified and tests pass.';
+}
+plan.forEach(([claim,why,title,role,method,pass],i)=>{
+ const letter='ABC'[i], item=records[i];
+ $('claims').insertAdjacentHTML('beforeend',`<article><b>${letter} · ${claim}</b><p>${why}</p><a href="#test${i}">↓ ${title}</a></article>`);
+ const card=document.createElement('article');card.id='test'+i;card.tabIndex=-1;
+ card.innerHTML=`<b>${letter} · ${title}</b><br><small>${role}</small><p>${method}</p><details><summary>Pass criteria &amp; evidence</summary><p>${pass}</p>
+ <label>Assigned to<input type=text data-field=owner placeholder="Name or role"></label>
+ <label>Review date<input type=date data-field=date></label>
+ <label>Evidence &amp; source<textarea rows=4 data-field=evidence placeholder="Measurements, agreed limits, source and next step"></textarea></label></details>
+ <label>Result <select data-field=result><option>Not run</option><option>Inconclusive</option><option>Fail</option><option>Pass</option></select></label><small class=hint>Record evidence to unlock results.</small>`;
+ $('checks').append(card);
+ const result=card.querySelector('select');
+ function sync(){
+  result.disabled=!item.evidence.trim();card.querySelector('.hint').hidden=!result.disabled;
+  if(result.disabled)item.result=result.value='Not run';
+  card.dataset.state=item.result;
+ }
+ card.querySelectorAll('[data-field]').forEach(el=>{
+  const field=el.dataset.field;el.value=item[field];
+  el.oninput=()=>{item[field]=el.value;if(field==='evidence')item.result=result.value='Not run';sync();refreshPlan();
+   try{localStorage.setItem(testKey,JSON.stringify(records))}catch{$('save').textContent='Storage unavailable · session only'}
+  };
+ });sync();
+});
+function brief(){
+ const lines=['Support cost review | Internal FDE handoff',new Date().toISOString().slice(0,10),'Outcome: Reduce reported monthly spend from $20,000 to $10,000 including AI and human review. Confirm deadline and service limits.','Client discovery'];
+ questions.forEach(([topic,q],i)=>lines.push(topic+' — '+(data[i].done?'Verified: '+data[i].note:'Open: '+q)));
+ lines.push('Illustrative scenario, not evidence', $('decision').textContent,$('hypothesis').textContent,
+ ...fields.map(el=>el.labels[0].textContent.split(/\d/)[0].trim()+': '+el.value+(el.type==='range'?'%':'')),
+ ...Array.from($('lines').children,row=>row.firstChild.textContent+': '+row.lastChild.textContent),
+ 'Run A before B. Begin C with finance and reconcile after B. Use the client target, not a hypothetical baseline. Keep raw tickets in client systems.');
+ plan.forEach(([claim,why,title,role,method,pass],i)=>{
+  const x=records[i];lines.push(`${'ABC'[i]} · ${claim}: ${why}`,`${title} | ${role} | Assigned: ${x.owner||'TBD'} | Review: ${x.date||'TBD'}`,method,'Pass if: '+pass,'Result: '+x.result+' | Evidence: '+(x.evidence||'Pending'));
+ });
+ lines.push($('nextStep').textContent,...Array.from($('reviewBox').querySelectorAll('p'),p=>p.textContent.replace(/(rollout|Retest|Revise)/,'$1: ')));
+ return lines.join('\n\n');
+}
+const exportBox=$('exportBox'), exportText=$('exportText'), retry=$('retryExport');
+$('handoff').onclick=()=>{
+ exportText.value='';
+ retry.hidden=true;
+ $('exportStatus').textContent='Could not prepare the brief. Check your inputs and try again.';
+ exportBox.showModal();
+ exportText.value=brief();
+ $('exportStatus').textContent='If the file doesn’t appear in Downloads, copy the text below or open the workspace directly in your browser.';
+ retry.href=URL.createObjectURL(new Blob([exportText.value],{type:'text/plain;charset=utf-8'}));
+ retry.hidden=false;
+ retry.click();
+};
+$('closeExport').onclick=()=>exportBox.close();
+exportBox.onclose=()=>{
+ const url=retry.href;
+ retry.removeAttribute('href');
+ if(url)setTimeout(()=>URL.revokeObjectURL(url),60000);
+};
+$('copyExport').onclick=async()=>{
+ try{await navigator.clipboard.writeText(exportText.value);$('exportStatus').textContent='Handoff copied.'}
+ catch{exportText.focus();exportText.select();$('exportStatus').textContent='Text selected. Use Copy, Ctrl+C or ⌘C.'}
+};
+function update(){refreshPlan();
+const confirmed=data.filter(item=>item.done).length;
+$('status').textContent=`${confirmed} of 6 answers verified. ${confirmed?'Verified client notes:':'No additional evidence verified yet.'}`;
+$('verified').replaceChildren();
+data.forEach((item,i)=>{if(item.done){const entry=document.createElement('p');entry.textContent=questions[i][0]+': '+item.note;$('verified').append(entry)}});
+const open=questions.filter((q,i)=>!data[i].done);$('count').textContent=`${open.length} open · ${6-open.length} verified`;$('progress').value=6-open.length;[...$('list').children].forEach((el,i)=>{el.hidden=$('filter').checked&&data[i].done;el.querySelector('span').textContent=data[i].done?'✓ Verified':''});$('draft').value=`Subject: Support costs: ${open.length?'questions before we assess a chatbot':'next steps for the cost review'}
+
+Hi [Name],
+
+Thanks for sharing your goal of cutting support costs in half. Before recommending a chatbot, I’d like to separate time your team could save from costs you could actually reduce.
+
+${open.length?'Could you help me fill in the following gaps? Estimates are fine for a first pass.\n\n'+open.map((q,i)=>`${i+1}. ${q[1]}`).join('\n\n')+'\n\nAn existing summary report is fine. Please leave out customer details.':'Thanks for clarifying the scope and constraints.'}
+
+Could we schedule 20 minutes this week to agree on how to review a sample of 100 recent tickets in your approved system? I’ll use that review to compare a chatbot with other ways to reduce support work and estimate monthly savings after ongoing costs.
+
+Best,
+[Your name]`;$('msg').textContent='Replace the names before sending.';save()}
+$('filter').onchange=update;update();const first=data.findIndex(d=>!d.done);if(first>=0)$('list').children[first].open=true;
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('draft').value);$('msg').textContent='Email copied. Replace the names before sending.'}catch{$('draft').select();$('msg').textContent='Text selected. Press Ctrl+C or ⌘C to copy.'}};
+$('download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('draft').value],{type:'text/plain;charset=utf-8'}));a.download='support-follow-up.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function show(i){
+ tabs.forEach((tab,j)=>{tab.setAttribute('aria-selected',i===j);tab.tabIndex=i===j?0:-1;$(tab.getAttribute('aria-controls')).hidden=i!==j});
+ tabs[i].focus();
+}
+tabs.forEach((tab,i)=>{
+ tab.onclick=()=>show(i);
+ tab.onkeydown=e=>{const next={ArrowLeft:(i+2)%3,ArrowRight:(i+1)%3,Home:0,End:2}[e.key];if(next!==undefined){e.preventDefault();show(next)}};
+});
+const fields=[...$('controls').querySelectorAll('input')];
+const examples=[[20000,25,30,700,300,5000],[20000,50,60,700,300,5000],[20000,80,80,700,300,5000]];
+const money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:0,maximumFractionDigits:2});
+function calculate(){
+ const values=fields.map(f=>f.valueAsNumber);
+ const [cost,work,real,fees,review,setup]=values;
+ $('w').value=work+'%';$('r').value=real+'%';$('lines').replaceChildren();
+ if(fields.some(f=>!f.value||!f.validity.valid)){
+  $('net').textContent='—';$('hypothesis').textContent='';$('decision').textContent=$('verdict').textContent='Check calculator inputs. Use whole dollars and a positive baseline.';return;
+ }
+ const gross=cost*work*real/10000, running=fees+review, net=gross-running, gap=cost/2-net;
+ const verdict=gap>0?`${money(gap)} short of the monthly savings goal.`:gap===0?'Exactly meets the monthly goal.':`Exceeds the monthly savings goal by ${money(-gap)}.`;
+ for(const id of ['decision','verdict'])$(id).classList.toggle('short',gap>0);
+ $('decision').textContent=`Scenario at ${money(cost)}/month: ${money(net)} net savings. ${verdict} Estimate only.`;
+ $('hypothesis').textContent=`The calculator assumes ${work}% less agent time and ${real}% of that capacity removable, with ${money(running)} in new monthly costs.`;
+ $('net').textContent=money(net);$('verdict').textContent=verdict;
+ const required=(cost/2+running)*10000/(cost*real);
+ for(const [label,value] of [
+ ['Gross savings',money(gross)],['New monthly costs',money(running)],['Projected monthly spend',money(cost-net)],['Target monthly spend',money(cost/2)],['Net reduction',(net*100/cost).toFixed(1)+'%'],['Agent time savings needed for target',required>100?'Unreachable at these costs':(Math.ceil(required*10)/10)+'%'],['Setup payback',net<=0?'No positive return':setup?Math.ceil(setup/net)+' months':'Immediate'],['First year after setup',money(12*net-setup)]]){
+ const line=document.createElement('div'),amount=document.createElement('b');line.className='line';amount.textContent=value;line.append(label,amount);$('lines').append(line);
+ }
+ $('preset').selectedIndex=[0,1,2].find(i=>examples[i].every((v,j)=>v===values[j]))??3;
+ try{localStorage.setItem(key+'-model',JSON.stringify(values))}catch{}
+}
+function apply(values){fields.forEach((f,i)=>f.value=values[i]);calculate()}
+$('preset').onchange=()=>apply(examples[$('preset').selectedIndex]);
+$('controls').oninput=calculate;
+let initial=examples[1];try{initial=JSON.parse(localStorage.getItem(key+'-model'))||initial}catch{}
+apply(initial);show(0);window.scrollTo(0,0);
+</script></html>
