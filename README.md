@@ -12,3 +12,7 @@ Can a chatbot cut a $20,000 monthly support bill in half? Open [index.html](inde
 The HTML is specific to the support case. The Markdown skill works with other problem statements. Browser storage is local, not shared. Exports include internal notes. Keep customer records and populated handoffs out of Git.
 
 ![Workflow preview](preview.png)
+
+## License
+
+[MIT](LICENSE) © 2026 Pankil K. Pandya
